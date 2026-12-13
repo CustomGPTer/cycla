@@ -12,6 +12,18 @@
 
 Cycla is a private cycling computer and coach: record rides with GPS and Bluetooth sensors, follow adaptive training plans and workouts, keep a bike garage and routes, with a Wear OS companion. Everything stays on the phone. No internet permission.
 
+### Riding
+
+- **Cycling computer:** Speed, distance, time, heart rate, power and cadence.
+- **Bluetooth sensors:** Heart-rate, speed, cadence and power meters.
+- **Wear OS companion:** Start, pause and see your ride on your watch.
+
+### Training and bikes
+
+- **Adaptive plans:** Plans that adjust to how your rides go.
+- **Workout library:** Structured workouts and your own.
+- **Bike garage:** Components and wear for each bike, plus calculators.
+
 ## Download the Cycla APK
 
 - **Official download:** [torusapps.com/cycla](https://torusapps.com/cycla/), with the app's screens, release notes and privacy X-ray.
