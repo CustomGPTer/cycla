@@ -1,9 +1,32 @@
-# Cycla
+<p align="center"><img src="screens/cycla-icon.svg" width="96" height="96" alt="Cycla icon"></p>
 
-Cycla for Android.
+<h1 align="center">Cycla</h1>
 
-**Download and details:** https://torusapps.com/cycla/
+<p align="center"><b>Cycling computer, training plans and bike garage.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
 
-This repository holds the release files. The source code is private.
+<p align="center"><a href="https://torusapps.com/cycla/"><b>Download Cycla APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/cycla/privacy/">Privacy policy</a></p>
 
-Developed by Jonathan Jackson.
+<p align="center"><img src="screens/cycla-1.webp" width="220" alt="Cycla screen 1"> <img src="screens/cycla-2.webp" width="220" alt="Cycla screen 2"> <img src="screens/cycla-3.webp" width="220" alt="Cycla screen 3"></p>
+
+## About Cycla
+
+Cycla is a private cycling computer and coach: record rides with GPS and Bluetooth sensors, follow adaptive training plans and workouts, keep a bike garage and routes, with a Wear OS companion. Everything stays on the phone. No internet permission.
+
+## Download the Cycla APK
+
+- **Official download:** [torusapps.com/cycla](https://torusapps.com/cycla/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/cycla/releases).
+- **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables, watches.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+
+## Privacy
+
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
+
+Full details: [privacy policy](https://torusapps.com/cycla/privacy/) and [terms of use](https://torusapps.com/cycla/terms/).
+
+---
+
+Cycla is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
